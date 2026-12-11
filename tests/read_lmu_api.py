@@ -239,6 +239,10 @@ def verify_data(info: lmu_data.SimInfo, player_index):
 
     print(separator)
 
+    if not info.LMUData.generic.gameVersion:
+        print("API not running, abort data verifying")
+        return
+
     list_zero_data(info.LMUData.scoring.scoringInfo, lmu_data.LMUScoringInfo)
 
     print(separator)

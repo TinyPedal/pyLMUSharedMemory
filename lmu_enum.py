@@ -18,7 +18,8 @@ class LMUVehicleClass(enum.Enum):
     LMP3 = enum.auto()
     GTE = enum.auto()
     GT3 = enum.auto()
-    PaceCar = 0x08
+    Innovative = enum.auto()
+    PaceCar = enum.auto()
     Unknown = 0xFF
 
 
